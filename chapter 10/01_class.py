@@ -1,0 +1,15 @@
+class Employee:
+    language ="Py"       # This is a class attribute
+    salary = "1200000"
+    
+harry = Employee()       # object creation
+harry.name = "Harry"     # This is an instance attribute
+print(harry.name , harry.language, harry.salary)
+
+ 
+rohan = Employee()                           
+rohan.name = "Rohan Roro Robinson" # This is an instance  attribute
+
+print(rohan.name , harry.salary, harry.language)
+
+#  Here name is instance attribute and salary and language are class attributes as they directly belong to the class.
